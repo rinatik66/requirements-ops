@@ -2,19 +2,27 @@
 
 A practical toolkit for converting messy requests into concise, versioned technical requirements.
 
-## Why
+## Why this exists
 
-In many teams, the hardest part of delivery is not coding. It is turning vague requests, meeting fragments, comments, screenshots, and revisions into a requirement set that engineering can actually build against.
+A large amount of delivery friction happens before implementation starts. Requirements arrive as rough messages, screenshots, meeting fragments, revisions, and partially conflicting expectations. Without a system, teams burn time aligning on basics instead of shipping.
 
-This repository documents a repeatable workflow for that step.
+This repository captures a repeatable workflow for turning raw input into technical requirements that engineering teams can actually build against.
+
+## What it solves
+
+- vague requests that are hard to implement
+- frequent requirement drift after meetings and comments
+- weak acceptance criteria
+- poor traceability between versions of a spec
+- review overhead caused by ambiguity
 
 ## What is inside
 
-- requirement templates for product and internal tooling tasks
-- prompt systems for turning raw input into technical requirements
-- a versioning approach for evolving specs over time
+- templates for product and internal tooling specs
+- prompts for requirement drafting
+- versioning patterns for evolving requirements
 - a review checklist for validating requirement quality
-- example inputs and outputs
+- example raw input for testing the workflow
 
 ## Target use cases
 
@@ -28,7 +36,7 @@ This repository documents a repeatable workflow for that step.
 ## Core principles
 
 - one task, one spec
-- specify what must happen, not implementation trivia
+- specify outcomes, not implementation trivia
 - make acceptance criteria testable
 - track requirement changes explicitly
 - mark uncertainty instead of hiding it
@@ -47,9 +55,9 @@ This repository documents a repeatable workflow for that step.
     └── sample_feature_request.md
 ```
 
-## Why this is useful
+## Positioning
 
-This toolkit is designed for environments where product, analytics, and engineering work close together and requirements often emerge from operations rather than clean upfront discovery.
+This toolkit is designed for environments where product, analytics, and engineering work closely together and requirements often emerge from operations rather than clean upfront discovery.
 
 ## License
 
